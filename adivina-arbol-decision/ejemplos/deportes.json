@@ -1,0 +1,121 @@
+{
+  "formato": "arbol-decision",
+  "version": 1,
+  "tema": "Deportes",
+  "raiz": {
+    "tipo": "pregunta",
+    "texto": "¿Se juega con pelota?",
+    "si": {
+      "tipo": "pregunta",
+      "texto": "¿Se juega en equipo?",
+      "si": {
+        "tipo": "pregunta",
+        "texto": "¿Se juega principalmente con los pies?",
+        "si": {
+          "tipo": "respuesta",
+          "texto": "Fútbol"
+        },
+        "no": {
+          "tipo": "pregunta",
+          "texto": "¿Se anota en un aro?",
+          "si": {
+            "tipo": "respuesta",
+            "texto": "Baloncesto"
+          },
+          "no": {
+            "tipo": "pregunta",
+            "texto": "¿Se juega sobre una red?",
+            "si": {
+              "tipo": "respuesta",
+              "texto": "Voleibol"
+            },
+            "no": {
+              "tipo": "respuesta",
+              "texto": "Béisbol"
+            }
+          }
+        }
+      },
+      "no": {
+        "tipo": "pregunta",
+        "texto": "¿Se usa raqueta?",
+        "si": {
+          "tipo": "pregunta",
+          "texto": "¿Se juega sobre una mesa?",
+          "si": {
+            "tipo": "respuesta",
+            "texto": "Ping pong"
+          },
+          "no": {
+            "tipo": "respuesta",
+            "texto": "Tenis"
+          }
+        },
+        "no": {
+          "tipo": "pregunta",
+          "texto": "¿Se juega sobre césped con palos?",
+          "si": {
+            "tipo": "respuesta",
+            "texto": "Golf"
+          },
+          "no": {
+            "tipo": "respuesta",
+            "texto": "Boliche"
+          }
+        }
+      }
+    },
+    "no": {
+      "tipo": "pregunta",
+      "texto": "¿Se practica en el agua?",
+      "si": {
+        "tipo": "pregunta",
+        "texto": "¿Se usa una tabla sobre las olas?",
+        "si": {
+          "tipo": "respuesta",
+          "texto": "Surf"
+        },
+        "no": {
+          "tipo": "respuesta",
+          "texto": "Natación"
+        }
+      },
+      "no": {
+        "tipo": "pregunta",
+        "texto": "¿Se usa una bicicleta?",
+        "si": {
+          "tipo": "respuesta",
+          "texto": "Ciclismo"
+        },
+        "no": {
+          "tipo": "pregunta",
+          "texto": "¿Es un deporte de combate?",
+          "si": {
+            "tipo": "pregunta",
+            "texto": "¿Se golpea con guantes?",
+            "si": {
+              "tipo": "respuesta",
+              "texto": "Boxeo"
+            },
+            "no": {
+              "tipo": "respuesta",
+              "texto": "Karate"
+            }
+          },
+          "no": {
+            "tipo": "pregunta",
+            "texto": "¿Consiste en correr?",
+            "si": {
+              "tipo": "respuesta",
+              "texto": "Atletismo"
+            },
+            "no": {
+              "tipo": "respuesta",
+              "texto": "Gimnasia"
+            }
+          }
+        }
+      }
+    }
+  }
+}

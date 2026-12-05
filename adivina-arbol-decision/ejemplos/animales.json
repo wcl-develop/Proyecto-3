@@ -1,0 +1,105 @@
+{
+  "formato": "arbol-decision",
+  "version": 1,
+  "tema": "Animales",
+  "raiz": {
+    "tipo": "pregunta",
+    "texto": "¿Es un mamífero?",
+    "si": {
+      "tipo": "pregunta",
+      "texto": "¿Vive en el agua?",
+      "si": {
+        "tipo": "pregunta",
+        "texto": "¿Es más grande que un automóvil?",
+        "si": {
+          "tipo": "respuesta",
+          "texto": "Ballena"
+        },
+        "no": {
+          "tipo": "respuesta",
+          "texto": "Delfín"
+        }
+      },
+      "no": {
+        "tipo": "pregunta",
+        "texto": "¿Es un animal doméstico?",
+        "si": {
+          "tipo": "pregunta",
+          "texto": "¿Maúlla?",
+          "si": {
+            "tipo": "respuesta",
+            "texto": "Gato"
+          },
+          "no": {
+            "tipo": "respuesta",
+            "texto": "Perro"
+          }
+        },
+        "no": {
+          "tipo": "pregunta",
+          "texto": "¿Tiene trompa?",
+          "si": {
+            "tipo": "respuesta",
+            "texto": "Elefante"
+          },
+          "no": {
+            "tipo": "pregunta",
+            "texto": "¿Tiene melena?",
+            "si": {
+              "tipo": "respuesta",
+              "texto": "León"
+            },
+            "no": {
+              "tipo": "respuesta",
+              "texto": "Mono"
+            }
+          }
+        }
+      }
+    },
+    "no": {
+      "tipo": "pregunta",
+      "texto": "¿Puede volar?",
+      "si": {
+        "tipo": "pregunta",
+        "texto": "¿Es un insecto?",
+        "si": {
+          "tipo": "respuesta",
+          "texto": "Mariposa"
+        },
+        "no": {
+          "tipo": "pregunta",
+          "texto": "¿Es un ave de presa?",
+          "si": {
+            "tipo": "respuesta",
+            "texto": "Águila"
+          },
+          "no": {
+            "tipo": "respuesta",
+            "texto": "Loro"
+          }
+        }
+      },
+      "no": {
+        "tipo": "pregunta",
+        "texto": "¿Tiene caparazón?",
+        "si": {
+          "tipo": "respuesta",
+          "texto": "Tortuga"
+        },
+        "no": {
+          "tipo": "pregunta",
+          "texto": "¿Tiene patas?",
+          "si": {
+            "tipo": "respuesta",
+            "texto": "Rana"
+          },
+          "no": {
+            "tipo": "respuesta",
+            "texto": "Serpiente"
+          }
+        }
+      }
+    }
+  }
+}

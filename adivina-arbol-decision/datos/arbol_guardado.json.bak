@@ -1,0 +1,49 @@
+{
+  "formato": "arbol-decision",
+  "version": 1,
+  "tema": "Animales y objetos",
+  "raiz": {
+    "tipo": "pregunta",
+    "texto": "¿Es un animal?",
+    "si": {
+      "tipo": "respuesta",
+      "texto": "Perro"
+    },
+    "no": {
+      "tipo": "pregunta",
+      "texto": "¿Tiene motor?",
+      "si": {
+        "tipo": "pregunta",
+        "texto": "¿Tiene 4 ruedas?",
+        "si": {
+          "tipo": "respuesta",
+          "texto": "Carro"
+        },
+        "no": {
+          "tipo": "pregunta",
+          "texto": "¿Viaja en el agua?",
+          "si": {
+            "tipo": "respuesta",
+            "texto": "Barco"
+          },
+          "no": {
+            "tipo": "respuesta",
+            "texto": "Moto"
+          }
+        }
+      },
+      "no": {
+        "tipo": "pregunta",
+        "texto": "¿Es digital?",
+        "si": {
+          "tipo": "respuesta",
+          "texto": "Computadora"
+        },
+        "no": {
+          "tipo": "respuesta",
+          "texto": "Lapiz"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "formato": "arbol-decision",
+  "version": 1,
+  "tema": "Objetos del hogar",
+  "raiz": {
+    "tipo": "pregunta",
+    "texto": "¿Es electrónico?",
+    "si": {
+      "tipo": "pregunta",
+      "texto": "¿Tiene pantalla?",
+      "si": {
+        "tipo": "pregunta",
+        "texto": "¿Cabe en el bolsillo?",
+        "si": {
+          "tipo": "respuesta",
+          "texto": "Celular"
+        },
+        "no": {
+          "tipo": "pregunta",
+          "texto": "¿Se usa para ver series?",
+          "si": {
+            "tipo": "respuesta",
+            "texto": "Televisor"
+          },
+          "no": {
+            "tipo": "respuesta",
+            "texto": "Computadora"
+          }
+        }
+      },
+      "no": {
+        "tipo": "pregunta",
+        "texto": "¿Enfría alimentos?",
+        "si": {
+          "tipo": "respuesta",
+          "texto": "Refrigerador"
+        },
+        "no": {
+          "tipo": "pregunta",
+          "texto": "¿Produce sonido?",
+          "si": {
+            "tipo": "respuesta",
+            "texto": "Parlante"
+          },
+          "no": {
+            "tipo": "pregunta",
+            "texto": "¿Calienta comida?",
+            "si": {
+              "tipo": "respuesta",
+              "texto": "Microondas"
+            },
+            "no": {
+              "tipo": "respuesta",
+              "texto": "Licuadora"
+            }
+          }
+        }
+      }
+    },
+    "no": {
+      "tipo": "pregunta",
+      "texto": "¿Es un mueble?",
+      "si": {
+        "tipo": "pregunta",
+        "texto": "¿Sirve para dormir?",
+        "si": {
+          "tipo": "respuesta",
+          "texto": "Cama"
+        },
+        "no": {
+          "tipo": "pregunta",
+          "texto": "¿Sirve para sentarse?",
+          "si": {
+            "tipo": "respuesta",
+            "texto": "Silla"
+          },
+          "no": {
+            "tipo": "respuesta",
+            "texto": "Mesa"
+          }
+        }
+      },
+      "no": {
+        "tipo": "pregunta",
+        "texto": "¿Se usa en la cocina?",
+        "si": {
+          "tipo": "pregunta",
+          "texto": "¿Sirve para cortar?",
+          "si": {
+            "tipo": "respuesta",
+            "texto": "Cuchillo"
+          },
+          "no": {
+            "tipo": "pregunta",
+            "texto": "¿Sirve para beber?",
+            "si": {
+              "tipo": "respuesta",
+              "texto": "Taza"
+            },
+            "no": {
+              "tipo": "respuesta",
+              "texto": "Sartén"
+            }
+          }
+        },
+        "no": {
+          "tipo": "pregunta",
+          "texto": "¿Sirve para escribir?",
+          "si": {
+            "tipo": "respuesta",
+            "texto": "Lápiz"
+          },
+          "no": {
+            "tipo": "pregunta",
+            "texto": "¿Sirve para abrir puertas?",
+            "si": {
+              "tipo": "respuesta",
+              "texto": "Llave"
+            },
+            "no": {
+              "tipo": "respuesta",
+              "texto": "Libro"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "formato": "arbol-decision",
+  "version": 1,
+  "tema": "Medios de transporte",
+  "raiz": {
+    "tipo": "pregunta",
+    "texto": "¿Va por el aire?",
+    "si": {
+      "tipo": "pregunta",
+      "texto": "¿Tiene hélices en la parte superior?",
+      "si": {
+        "tipo": "respuesta",
+        "texto": "Helicóptero"
+      },
+      "no": {
+        "tipo": "pregunta",
+        "texto": "¿Transporta pasajeros?",
+        "si": {
+          "tipo": "respuesta",
+          "texto": "Avión"
+        },
+        "no": {
+          "tipo": "pregunta",
+          "texto": "¿Se infla con aire caliente?",
+          "si": {
+            "tipo": "respuesta",
+            "texto": "Globo aerostático"
+          },
+          "no": {
+            "tipo": "respuesta",
+            "texto": "Cohete"
+          }
+        }
+      }
+    },
+    "no": {
+      "tipo": "pregunta",
+      "texto": "¿Va por el agua?",
+      "si": {
+        "tipo": "pregunta",
+        "texto": "¿Va por debajo del agua?",
+        "si": {
+          "tipo": "respuesta",
+          "texto": "Submarino"
+        },
+        "no": {
+          "tipo": "pregunta",
+          "texto": "¿Tiene velas?",
+          "si": {
+            "tipo": "respuesta",
+            "texto": "Velero"
+          },
+          "no": {
+            "tipo": "pregunta",
+            "texto": "¿Es muy grande?",
+            "si": {
+              "tipo": "respuesta",
+              "texto": "Crucero"
+            },
+            "no": {
+              "tipo": "respuesta",
+              "texto": "Lancha"
+            }
+          }
+        }
+      },
+      "no": {
+        "tipo": "pregunta",
+        "texto": "¿Va sobre rieles?",
+        "si": {
+          "tipo": "pregunta",
+          "texto": "¿Es subterráneo?",
+          "si": {
+            "tipo": "respuesta",
+            "texto": "Metro"
+          },
+          "no": {
+            "tipo": "respuesta",
+            "texto": "Tren"
+          }
+        },
+        "no": {
+          "tipo": "pregunta",
+          "texto": "¿Tiene dos ruedas?",
+          "si": {
+            "tipo": "pregunta",
+            "texto": "¿Tiene motor?",
+            "si": {
+              "tipo": "respuesta",
+              "texto": "Motocicleta"
+            },
+            "no": {
+              "tipo": "respuesta",
+              "texto": "Bicicleta"
+            }
+          },
+          "no": {
+            "tipo": "pregunta",
+            "texto": "¿Transporta muchos pasajeros?",
+            "si": {
+              "tipo": "respuesta",
+              "texto": "Autobús"
+            },
+            "no": {
+              "tipo": "pregunta",
+              "texto": "¿Es para carga pesada?",
+              "si": {
+                "tipo": "respuesta",
+                "texto": "Camión"
+              },
+              "no": {
+                "tipo": "respuesta",
+                "texto": "Automóvil"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

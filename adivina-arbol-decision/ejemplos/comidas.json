@@ -1,0 +1,113 @@
+{
+  "formato": "arbol-decision",
+  "version": 1,
+  "tema": "Comidas",
+  "raiz": {
+    "tipo": "pregunta",
+    "texto": "¿Es dulce?",
+    "si": {
+      "tipo": "pregunta",
+      "texto": "¿Se sirve frío?",
+      "si": {
+        "tipo": "pregunta",
+        "texto": "¿Se sirve en cono?",
+        "si": {
+          "tipo": "respuesta",
+          "texto": "Helado"
+        },
+        "no": {
+          "tipo": "respuesta",
+          "texto": "Gelatina"
+        }
+      },
+      "no": {
+        "tipo": "pregunta",
+        "texto": "¿Se hornea?",
+        "si": {
+          "tipo": "pregunta",
+          "texto": "¿Es redonda y plana?",
+          "si": {
+            "tipo": "respuesta",
+            "texto": "Galleta"
+          },
+          "no": {
+            "tipo": "respuesta",
+            "texto": "Pastel"
+          }
+        },
+        "no": {
+          "tipo": "pregunta",
+          "texto": "¿Es una fruta?",
+          "si": {
+            "tipo": "respuesta",
+            "texto": "Mango"
+          },
+          "no": {
+            "tipo": "respuesta",
+            "texto": "Chocolate"
+          }
+        }
+      }
+    },
+    "no": {
+      "tipo": "pregunta",
+      "texto": "¿Lleva carne?",
+      "si": {
+        "tipo": "pregunta",
+        "texto": "¿Va dentro de un pan?",
+        "si": {
+          "tipo": "pregunta",
+          "texto": "¿Lleva salchicha?",
+          "si": {
+            "tipo": "respuesta",
+            "texto": "Perro caliente"
+          },
+          "no": {
+            "tipo": "respuesta",
+            "texto": "Hamburguesa"
+          }
+        },
+        "no": {
+          "tipo": "pregunta",
+          "texto": "¿Se sirve en una tortilla?",
+          "si": {
+            "tipo": "respuesta",
+            "texto": "Taco"
+          },
+          "no": {
+            "tipo": "respuesta",
+            "texto": "Pollo frito"
+          }
+        }
+      },
+      "no": {
+        "tipo": "pregunta",
+        "texto": "¿Lleva queso derretido?",
+        "si": {
+          "tipo": "respuesta",
+          "texto": "Pizza"
+        },
+        "no": {
+          "tipo": "pregunta",
+          "texto": "¿Lleva arroz?",
+          "si": {
+            "tipo": "respuesta",
+            "texto": "Gallo pinto"
+          },
+          "no": {
+            "tipo": "pregunta",
+            "texto": "¿Está hecha de papa?",
+            "si": {
+              "tipo": "respuesta",
+              "texto": "Papas fritas"
+            },
+            "no": {
+              "tipo": "respuesta",
+              "texto": "Ensalada"
+            }
+          }
+        }
+      }
+    }
+  }
+}
